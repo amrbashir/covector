@@ -1,6 +1,6 @@
 //#region ../covector/package.json
 var name = "covector";
-var version = "0.13.1";
+var version = "0.13.2";
 var license = "Apache-2.0";
 var homepage = "https://github.com/jbolda/covector#readme";
 var author = "Jacob Bolda <me@jacobbolda.com> (https://www.jacobbolda.com/)";
@@ -26,10 +26,10 @@ var scripts = {
 };
 var dependencies = {
 	"@clack/prompts": "^1.6.0",
-	"@covector/apply": "0.11.1",
-	"@covector/assemble": "0.13.1",
-	"@covector/changelog": "0.13.1",
-	"@covector/command": "0.9.1",
+	"@covector/apply": "0.11.2",
+	"@covector/assemble": "0.13.2",
+	"@covector/changelog": "0.13.2",
+	"@covector/command": "0.9.2",
 	"@covector/files": "0.9.1",
 	"@effectionx/context-api": "^0.6.0",
 	"effection": "^4.1.0",
